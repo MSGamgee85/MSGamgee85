@@ -33,7 +33,6 @@ I'm a professional transitioning into `data-driven` and `technology-focused` rol
 
 ## 🧰 Tech Box
 
-### Languages
 ```python
 * Python;
 * HTML / CSS;
