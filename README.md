@@ -29,8 +29,6 @@ I'm a professional transitioning into `data-driven` and `technology-focused` rol
 * Risk Management Models 🧗‍♂️
 * Brazilian Bonds and Derivatives Pricing💲
 
-![](https://www.python.org/static/community_logos/python-logo-master-v3-TM.png)
-
 ---
 
 ## 🧰 Tech Box
